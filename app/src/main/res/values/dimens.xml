@@ -1,0 +1,9 @@
+<resources>
+    <dimen name="screen_padding">20dp</dimen>
+    <dimen name="card_radius">24dp</dimen>
+    <dimen name="auth_card_radius">28dp</dimen>
+    <dimen name="button_radius">10dp</dimen>
+    <dimen name="input_radius">16dp</dimen>
+    <dimen name="card_padding">20dp</dimen>
+    <dimen name="section_gap">18dp</dimen>
+</resources>

@@ -1,0 +1,22 @@
+<resources>
+    <color name="primary">#21CADA</color>
+    <color name="primary_dark">#0797AC</color>
+    <color name="primary_light">#D9FAFF</color>
+    <color name="accent">#B8FF12</color>
+    <color name="accent_blue">#5E7FE8</color>
+    <color name="accent_blue_pressed">#4D68C9</color>
+    <color name="background">#1FCBDD</color>
+    <color name="surface">#FFFFFF</color>
+    <color name="surface_translucent">#F8FFFFFF</color>
+    <color name="surface_soft">#F4F4F4</color>
+    <color name="input_surface">#F5F7FA</color>
+    <color name="text_primary">#111111</color>
+    <color name="text_secondary">#666666</color>
+    <color name="divider">#D9D9D9</color>
+    <color name="danger">#F04438</color>
+    <color name="success">#20A35B</color>
+    <color name="warning">#F79009</color>
+    <color name="warning_soft">#E9FFC2</color>
+    <color name="danger_soft">#FFE5E5</color>
+    <color name="shadow_soft">#22000000</color>
+</resources>
